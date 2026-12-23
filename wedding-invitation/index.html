@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Ebesa &amp; Worke Wedding Invitation</title>
+    <meta
+      name="claude:search"
+      content="A wedding invitation for Youssef and Nour with an opening cover, music, photo gallery, countdown, venue, schedule and guestbook. Navy and ivory with blue flowers."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600&family=Alex+Brush&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="cover">
+      <em style="left: 12%; top: 20%">✻</em
+      ><em style="left: 80%; top: 14%">✻</em
+      ><em style="left: 90%; top: 34%">✻</em
+      ><em style="left: 8%; top: 70%">✻</em
+      ><em style="left: 70%; top: 88%">✻</em
+      ><em style="left: 30%; top: 92%">✻</em>
+      <div class="inv">
+        <img class="l" src="images/flower-left.webp" alt="" /><img
+          class="r"
+          src="images/flower-right.webp"
+          alt=""
+        />
+        <div class="h">♥</div>
+        <p class="nm">Ebasa<br /><small>&amp;</small><br />Worke</p>
+        <p>❦</p>
+        <p>December 26, 2026 </p>
+        <p>Cordially Invites</p>
+        <p id="guest">Dear Guest</p>
+        <p>to celebrate with our family</p>
+        <button id="open">Open</button>
+      </div>
+    </div>
+    <button id="mus" aria-label="Pause music" hidden>♫</button>
+    <main>
+      <section class="build">
+        <h2>Save the Date</h2>
+        <p class="s">Ebasa&amp; Worke</p>
+        <p>December 26, 2026 </p>
+        <div id="env">
+          <img src="images/couple.jpg" alt="Ebasa and Worke" /><img
+            src="images/proposal.jpg"
+            alt="The proposal"
+          />
+          <div class="pocket"></div>
+          <div class="seal">♡</div>
+          <b class="fl" style="left: -14px; bottom: 60px">🌸</b
+          ><b class="fl" style="right: -12px; bottom: 0">💐</b>
+        </div>
+      </section>
+      <section class="build">
+        <div class="card">
+          <h2>Ceremony Info</h2>
+          <p>Together with our families<br />we invite you to our wedding</p>
+          <p class="s">Ebasa<br />&amp;<br />Worke</p>
+          <p>Katb al-Kitab<br />Nile Ritz Ballroom</p>
+          <p class="date">Saturday December 26, 2026 , 8:30</p>
+          <p>Walima<br />Marriott Mena House</p>
+          <p class="date">Saturday 21 December 26, 2026 , 20:00</p>
+        </div>
+      </section>
+      <section style="padding-inline: 0">
+        <h2>Photo Gallery</h2>
+        <div id="gal">
+          <img src="images/dancing.jpg" alt="Dancing" /><img
+            src="images/roses.jpg"
+            alt="Heart of roses"
+          /><img src="images/couple.jpg" alt="Smiling" /><img
+            src="images/proposal.jpg"
+            alt="Proposal"
+          />
+        </div>
+      </section>
+      <section>
+        <div class="card">
+          <h2>Reception Info</h2>
+          <p class="date">
+            Saturday December 26, 2026 <br />Welcome 17:30, reception 20:00
+          </p>
+          <p id="cd" style="font-size: 1.2rem"></p>
+          <b>December 26, 2026 </b>
+          <div id="cal"></div>
+          <a
+            class="b"
+            target="_blank"
+            rel="noopener"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youssef+%26+Nour+Wedding&dates=20270121T153000Z/20270121T220000Z&location=Marriott+Mena+House,+Cairo"
+            >Add to calendar</a
+          >
+        </div>
+      </section>
+      <section>
+        <h2>Wedding Reception Venue</h2>
+        <p>Marriott Mena House<br />6 Pyramids Road, Giza,Ethiopia</p>
+       <iframe
+  class="map"
+  style="display:block; width:100%; border:0"
+  src="https://maps.app.goo.gl/nGdthkPvxiT4b8MD9"
+  loading="lazy"
+  title="Venue map"
+></iframe>
+      </section>
+      <section>
+        <div class="card">
+          <h2>Wedding Day Schedule</h2>
+          <ol id="sch">
+            <li>
+              <b>17:30</b
+              ><span>Guests welcomed with dates and Arabic coffee</span>
+            </li>
+            <li><b>18:30</b><span>Katb al-kitab</span></li>
+            <li><b>19:30</b><span>Zaffa procession</span></li>
+            <li><b>20:00</b><span>The couple take the kosha</span></li>
+            <li><b>21:00</b><span>Walima dinner</span></li>
+            <li><b>22:30</b><span>Dabke and dancing</span></li>
+            <li><b>00:00</b><span>Sweets and farewell</span></li>
+          </ol>
+        </div>
+      </section>
+      <section>
+        <h2>Guestbook</h2>
+        <input id="nm" placeholder="Your name" maxlength="60" /><textarea
+          id="ms"
+          rows="3"
+          placeholder="Your wishes"
+          maxlength="400"
+        ></textarea
+        ><button id="send">Send wishes</button>
+        <p id="st" role="status"></p>
+        <div id="list"></div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
