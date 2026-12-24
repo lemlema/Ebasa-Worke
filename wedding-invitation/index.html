@@ -94,7 +94,7 @@
             Saturday December 26, 2026 <br />Welcome 
           </p>
           <p id="cd" style="font-size: 1.2rem"></p>
-          <b>December 26, 2026 </b>
+
           <div id="cal"></div>
           <a
             class="b"
@@ -106,37 +106,70 @@
         </div>
       </section>
       <section>
-        <h2>Wedding Reception Venue</h2>
-        <p>Marriott Mena House<br />6 Pyramids Road, Giza,Ethiopia</p>
-       <iframe
-  class="map"
-  style="display:block; width:100%; border:0"
-  src="https://www.google.com/maps?q=9.022401,38.851384&z=16&output=embed"
-  loading="lazy"
-  title="Venue map"
-></iframe>
-<a
-  class="b"
-  target="_blank"
-  rel="noopener"
-  href="https://www.google.com/maps/dir/?api=1&destination=9.022401,38.851384"
-  >Get directions</a
->
+  <style>
+  .venues { max-width:460px; margin:0 auto; text-align:left; }
+  .venue {
+    display:flex; gap:12px; align-items:center;
+    background:#fff; border:2px solid transparent; border-radius:14px;
+    padding:12px; margin-bottom:10px; cursor:pointer;
+    box-shadow:0 3px 10px #0000000f;
+  }
+  .venue.on { border-color:#b8893b; }
+  .num {
+    flex:none; width:34px; height:34px; border-radius:50%;
+    background:#4a2602; color:#fff; display:grid; place-items:center;
+  }
+  .info { flex:1; line-height:1.35; }
+  .info small { display:block; opacity:.75; }
+  .venue .b { flex:none; padding:6px 14px; font-size:.85rem; }
+  #vmap { display:block; width:100%; height:280px; border:0; border-radius:14px; }
+</style>
+
+<h2>Wedding Venues</h2>
+<div class="venues">
+  <div class="venue on" data-q="8.986977,38.724259">
+    <span class="num">1</span>
+    <div class="info"><b>Groom's Home</b><small>Bole Homes, near the Bangladesh Embassy</small></div>
+    <a class="b" target="_blank" rel="noopener" href="https://maps.app.goo.gl/sYiWDZUXPP5CDzge7">Directions</a>
+  </div>
+  <div class="venue" data-q="8.999507,38.779948">
+    <span class="num">2</span>
+    <div class="info"><b>Church Ceremony</b><small>Bole Mekane Yesus Church (Bole Atlas)</small></div>
+    <a class="b" target="_blank" rel="noopener" href="https://maps.app.goo.gl/pMskfZtxqtwPsngEA">Directions</a>
+  </div>
+  <div class="venue" data-q="8.899249,38.815744">
+    <span class="num">3</span>
+    <div class="info"><b>Wedding Lunch</b><small>Swedish Fika, Koye Feche Roundabout</small></div>
+    <a class="b" target="_blank" rel="noopener" href="https://maps.app.goo.gl/4vuzSkFDpw3vXyJ57">Directions</a>
+  </div>
+
+  <iframe id="vmap" title="Venue map" loading="lazy"
+    src="https://www.google.com/maps?q=8.986977,38.724259&z=16&output=embed"></iframe>
+</div>
+
+<script>
+  document.querySelectorAll(".venue").forEach(card => {
+    card.onclick = () => {
+      document.querySelectorAll(".venue").forEach(c => c.classList.remove("on"));
+      card.classList.add("on");
+      document.getElementById("vmap").src =
+        `https://www.google.com/maps?q=${card.dataset.q}&z=16&output=embed`;
+    };
+  });
+</script>
       </section>
       <section>
         <div class="card">
           <h2>Wedding Day Schedule</h2>
           <ol id="sch">
             <li>
-              <b>17:30</b
-              ><span>Guests welcomed with dates and Arabic coffee</span>
+              <b>9:00AM(3:30LT)</b
+              ><span>Guests welcomed</span>
             </li>
-            <li><b>18:30</b><span>Katb al-kitab</span></li>
-            <li><b>19:30</b><span>Zaffa procession</span></li>
-            <li><b>20:00</b><span>The couple take the kosha</span></li>
-            <li><b>21:00</b><span>Walima dinner</span></li>
-            <li><b>22:30</b><span>Dabke and dancing</span></li>
-            <li><b>00:00</b><span>Sweets and farewell</span></li>
+            <li><b>10:AM(4:0LT) </b><span>Groom’sHome (Wedding Celebration Begins at Groom’s)</span></li>
+            <li><b>12:30PM(6:30LT) </b><span>Church(Church Ceremony)</span></li>
+            <li><b>2:00PM(8:00LT) </b><span>Lunch,Swedish Fika</span></li>
+      
           </ol>
         </div>
       </section>

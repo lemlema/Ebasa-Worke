@@ -1,7 +1,7 @@
 const $ = (s) => document.querySelector(s);
 
 // Wedding date and time (+02:00 is Cairo). Used by the countdown and calendar.
-const WEDDING_DATE = "2027-01-21T17:30:00+02:00";
+const WEDDING_DATE = "2026-12-26T17:30:00+02:00";
 const [YEAR, MONTH, DAY] = WEDDING_DATE.slice(0, 10).split("-").map(Number);
 
 let c =

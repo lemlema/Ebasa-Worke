@@ -256,19 +256,20 @@ button,
     #cfe3c8;
   display: grid;
   place-items: center;
-  font-size: 44px;
+  font-size: 30px;
   margin-bottom: 16px;
 }
 ol {
   list-style: none;
   padding: 0;
   margin: 0;
+   max-width: 420px;
   text-align: left;
 }
 li {
   display: grid;
-  grid-template-columns: 62px 1fr;
-  gap: 14px;
+  grid-template-columns:90px 1fr;
+  gap: 40px;
 }
 li span {
   border-left: 2px solid var(--g);
@@ -431,3 +432,6 @@ textarea {
     cursor: pointer;
     z-index: 9999;
 }
+#vmap, #map3 { display: none !important; }   /* hides the empty map */
+section:has(.venues) { padding-bottom: 10px !important; min-height: 0 !important; height: auto !important; }
+section:has(.venues) + section { padding-top: 10px !important; margin-top: 0 !important; }
